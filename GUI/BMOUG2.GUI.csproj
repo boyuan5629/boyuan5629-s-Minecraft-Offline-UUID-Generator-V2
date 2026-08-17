@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows10.0.26100.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <SupportedOSPlatformVersion>7.0</SupportedOSPlatformVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <Authors>boyuan5629</Authors>
+    <Product>boyuan5629-s-Minecraft-offline-UUID-generator 2 -GUI</Product>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BMOUG2.Core\BMOUG2.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Boyuan5629 codebase">
+      <HintPath>..\..\Boyuan5629 codebase\Boyuan5629 codebase\bin\Debug\net8.0\Boyuan5629 codebase.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
+  <Project Path="BMOUG2.Core/BMOUG2.Core.csproj" />
+  <Project Path="CLI/BMOUG2.CLI.csproj" />
+  <Project Path="Entrance/BMOUG2._Entrance.csproj" />
+  <Project Path="GUI/BMOUG2.GUI.csproj" Id="2dc26102-abcd-456a-b9f6-a1d98fdaf7af" />
+  <Project Path="TUI/BMOUG2.TUI.csproj" Id="f258cd7d-c166-4e43-9e19-1e6544b014c8" />
+</Solution>

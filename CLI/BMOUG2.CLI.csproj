@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Authors>boyuan5629</Authors>
+    <Product>boyuan5629-s-Minecraft-offline-UUID-generator 2 -CLI</Product>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\.editorconfig" Link=".editorconfig" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BMOUG2.Core\BMOUG2.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Boyuan5629 codebase">
+      <HintPath>..\..\Boyuan5629 codebase\Boyuan5629 codebase\bin\Debug\net8.0\Boyuan5629 codebase.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
